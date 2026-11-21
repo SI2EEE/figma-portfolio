@@ -1,0 +1,294 @@
+{
+  "survey_n": 120,
+  "interview_rows": 64,
+  "interview_people": 8,
+  "duplicate_survey_ids": 0,
+  "duplicate_interview_people": 0,
+  "missing_survey_cells": 0,
+  "missing_interview_cells": 0,
+  "invalid_choice_count": 0,
+  "scale_out_of_range": 0,
+  "survey_id_sequence_ok": true,
+  "interview_ids": [
+    "I001",
+    "I002",
+    "I003",
+    "I004",
+    "I005",
+    "I006",
+    "I007",
+    "I008"
+  ],
+  "interview_link_ok": true,
+  "answers_per_person": {
+    "I001": 8,
+    "I002": 8,
+    "I003": 8,
+    "I004": 8,
+    "I005": 8,
+    "I006": 8,
+    "I007": 8,
+    "I008": 8
+  },
+  "question_set_ok": true,
+  "data_type_survey_ok": true,
+  "data_type_interview_ok": true,
+  "satisfied_like_n": 27,
+  "with_friction_n": 90,
+  "means": {
+    "ease_find": 3.73,
+    "detail_sufficiency": 3.52,
+    "rating_trust": 3.23,
+    "return_intent": 3.5
+  },
+  "low_1_2": {
+    "ease_find": {
+      "n": 18,
+      "pct": 15
+    },
+    "detail_sufficiency": {
+      "n": 27,
+      "pct": 22.5
+    },
+    "rating_trust": {
+      "n": 33,
+      "pct": 27.5
+    },
+    "return_intent": {
+      "n": 27,
+      "pct": 22.5
+    }
+  },
+  "high_4_5": {
+    "ease_find": {
+      "n": 74,
+      "pct": 61.7
+    },
+    "detail_sufficiency": {
+      "n": 67,
+      "pct": 55.8
+    },
+    "rating_trust": {
+      "n": 50,
+      "pct": 41.7
+    },
+    "return_intent": {
+      "n": 67,
+      "pct": 55.8
+    }
+  },
+  "dist": {
+    "age_group": {
+      "18-24세": {
+        "n": 34,
+        "pct": 28.3
+      },
+      "35-44세": {
+        "n": 22,
+        "pct": 18.3
+      },
+      "25-34세": {
+        "n": 53,
+        "pct": 44.2
+      },
+      "45세 이상": {
+        "n": 11,
+        "pct": 9.2
+      }
+    },
+    "occupation": {
+      "학생": {
+        "n": 32,
+        "pct": 26.7
+      },
+      "직장인": {
+        "n": 54,
+        "pct": 45
+      },
+      "프리랜서": {
+        "n": 27,
+        "pct": 22.5
+      },
+      "그 외": {
+        "n": 7,
+        "pct": 5.8
+      }
+    },
+    "device": {
+      "스마트폰": {
+        "n": 58,
+        "pct": 48.3
+      },
+      "태블릿": {
+        "n": 21,
+        "pct": 17.5
+      },
+      "PC": {
+        "n": 41,
+        "pct": 34.2
+      }
+    },
+    "frequency": {
+      "주 1-2회": {
+        "n": 66,
+        "pct": 55
+      },
+      "주 3회 이상": {
+        "n": 26,
+        "pct": 21.7
+      },
+      "주 1회 미만": {
+        "n": 28,
+        "pct": 23.3
+      }
+    },
+    "primary_service": {
+      "넷플릭스": {
+        "n": 49,
+        "pct": 40.8
+      },
+      "티빙": {
+        "n": 20,
+        "pct": 16.7
+      },
+      "아직 정하지 않음": {
+        "n": 7,
+        "pct": 5.8
+      },
+      "왓챠": {
+        "n": 33,
+        "pct": 27.5
+      },
+      "극장 또는 기타": {
+        "n": 11,
+        "pct": 9.2
+      }
+    },
+    "important_info": {
+      "줄거리": {
+        "n": 31,
+        "pct": 25.8
+      },
+      "장르": {
+        "n": 26,
+        "pct": 21.7
+      },
+      "평점": {
+        "n": 29,
+        "pct": 24.2
+      },
+      "출연진": {
+        "n": 16,
+        "pct": 13.3
+      },
+      "개봉연도": {
+        "n": 18,
+        "pct": 15
+      }
+    },
+    "save_behavior": {
+      "저장하고 나중에 다시 본다": {
+        "n": 40,
+        "pct": 33.3
+      },
+      "저장하지만 잘 다시 보지 않는다": {
+        "n": 57,
+        "pct": 47.5
+      },
+      "저장하지 않는다": {
+        "n": 23,
+        "pct": 19.2
+      }
+    },
+    "friction": {
+      "특별히 막힌 순간은 없었다": {
+        "n": 30,
+        "pct": 25
+      },
+      "저장하거나 다시 찾을 때": {
+        "n": 26,
+        "pct": 21.7
+      },
+      "상세 정보를 볼 때": {
+        "n": 27,
+        "pct": 22.5
+      },
+      "무엇을 검색할지 정할 때": {
+        "n": 13,
+        "pct": 10.8
+      },
+      "목록에서 하나를 고를 때": {
+        "n": 24,
+        "pct": 20
+      }
+    }
+  },
+  "age_freq": {
+    "18-24세": {
+      "n": 34,
+      "주 1회 미만": 6,
+      "주 1-2회": 22,
+      "주 3회 이상": 6
+    },
+    "25-34세": {
+      "n": 53,
+      "주 1회 미만": 16,
+      "주 1-2회": 27,
+      "주 3회 이상": 10
+    },
+    "35-44세": {
+      "n": 22,
+      "주 1회 미만": 5,
+      "주 1-2회": 11,
+      "주 3회 이상": 6
+    },
+    "45세 이상": {
+      "n": 11,
+      "주 1회 미만": 1,
+      "주 1-2회": 6,
+      "주 3회 이상": 4
+    }
+  },
+  "selected": [
+    {
+      "interview_id": "I001",
+      "respondent_id": "S001",
+      "name": "민서"
+    },
+    {
+      "interview_id": "I002",
+      "respondent_id": "S006",
+      "name": "지훈"
+    },
+    {
+      "interview_id": "I003",
+      "respondent_id": "S007",
+      "name": "하은"
+    },
+    {
+      "interview_id": "I004",
+      "respondent_id": "S003",
+      "name": "도윤"
+    },
+    {
+      "interview_id": "I005",
+      "respondent_id": "S004",
+      "name": "서연"
+    },
+    {
+      "interview_id": "I006",
+      "respondent_id": "S010",
+      "name": "유진"
+    },
+    {
+      "interview_id": "I007",
+      "respondent_id": "S002",
+      "name": "하늘"
+    },
+    {
+      "interview_id": "I008",
+      "respondent_id": "S005",
+      "name": "다은"
+    }
+  ]
+}

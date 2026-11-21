@@ -1,0 +1,66 @@
+{
+  "createAttempt": {
+    "ok": false,
+    "error": "The caller does not have permission"
+  },
+  "spreadsheetId": "1u3ZM7rxKdTchl8mXcVgqO5u20kS98wNGk_zY5fvtTV4",
+  "url": "https://docs.google.com/spreadsheets/d/1u3ZM7rxKdTchl8mXcVgqO5u20kS98wNGk_zY5fvtTV4",
+  "title": "MoviePick_UX_Research_Week03",
+  "share": "anyone_reader",
+  "verification": {
+    "survey_header": [
+      "respondent_id",
+      "data_type",
+      "age_group",
+      "occupation",
+      "device",
+      "frequency",
+      "primary_service",
+      "important_info",
+      "ease_find",
+      "detail_sufficiency",
+      "rating_trust",
+      "save_behavior",
+      "friction",
+      "return_intent"
+    ],
+    "survey_data_rows": 120,
+    "survey_first_id": "S001",
+    "survey_last_id": "S120",
+    "survey_ids_continuous": true,
+    "survey_data_type_all_synthetic": true,
+    "survey_empty_cells": 0,
+    "interview_header": [
+      "interview_id",
+      "respondent_id",
+      "display_name_fictional",
+      "data_type",
+      "question_id",
+      "question",
+      "answer"
+    ],
+    "interview_data_rows": 64,
+    "interview_people": 8,
+    "interview_ids": [
+      "I001",
+      "I002",
+      "I003",
+      "I004",
+      "I005",
+      "I006",
+      "I007",
+      "I008"
+    ],
+    "interview_data_type_all_reconstruction": true,
+    "interview_empty_cells": 0,
+    "interview_link_ok": true,
+    "dictionary_rows": 22,
+    "dictionary_has_synthetic_note": true,
+    "csv_unchanged_survey_rows": 121,
+    "csv_unchanged_interview_rows": 65,
+    "matches_csv_survey_count": true,
+    "matches_csv_interview_count": true,
+    "sample_interview_answer_matches_csv": true
+  },
+  "pass": true
+}

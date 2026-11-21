@@ -1,0 +1,14 @@
+---
+description: Put new Figma files in the Figma_ team folder 26.11_FIGMA_MCP
+alwaysApply: true
+---
+
+# Figma destination
+
+When creating Figma files for this project, use the Figma_ Pro team and the existing folder `26.11_FIGMA_MCP`.
+
+- planKey: `team::1352804771039027060`
+- projectId: `685883477`
+- Folder URL: `https://www.figma.com/files/team/1352804771039027060/folder/685883477`
+
+Pass both `planKey` and `projectId` to `create_new_file`. Default `editorType` is `design` (not slides or figjam) unless the user explicitly asks otherwise. Do not create files in Drafts, SIEEEEE, or 09~.

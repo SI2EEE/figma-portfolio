@@ -1,0 +1,12 @@
+{
+  "spreadsheetId": "1u3ZM7rxKdTchl8mXcVgqO5u20kS98wNGk_zY5fvtTV4",
+  "url": "https://docs.google.com/spreadsheets/d/1u3ZM7rxKdTchl8mXcVgqO5u20kS98wNGk_zY5fvtTV4",
+  "share": "anyone_reader",
+  "surveyRows": 121,
+  "interviewRows": 65,
+  "verificationPass": true,
+  "createAttempt": {
+    "ok": false,
+    "error": "The caller does not have permission"
+  }
+}
