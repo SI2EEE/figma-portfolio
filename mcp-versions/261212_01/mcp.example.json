@@ -1,0 +1,75 @@
+{
+  "mcpServers": {
+    "Notion": {
+      "command": "npx",
+      "args": ["-y", "@suekou/mcp-notion-server"],
+      "env": {
+        "NOTION_API_TOKEN": "YOUR_NOTION_API_TOKEN"
+      }
+    },
+    "Youtube": {
+      "command": "npx",
+      "args": ["-y", "youtube-data-mcp-server"],
+      "env": {
+        "YOUTUBE_API_KEY": "YOUR_YOUTUBE_API_KEY",
+        "YOUTUBE_TRANSCRIPT_LANG": "ko"
+      }
+    },
+    "GoogleForms": {
+      "command": "node",
+      "args": ["google-mcp/forms/server.mjs"]
+    },
+    "Slack": {
+      "url": "https://mcp.slack.com/mcp"
+    },
+    "Firecrawl": {
+      "command": "npx",
+      "args": ["-y", "firecrawl-mcp@3"],
+      "env": {
+        "FIRECRAWL_API_KEY": "YOUR_FIRECRAWL_API_KEY"
+      }
+    },
+    "TalkToFigma": {
+      "command": "bunx",
+      "args": ["cursor-talk-to-figma-mcp@latest"]
+    },
+    "Playwright": {
+      "command": "npx",
+      "args": ["@playwright/mcp@latest"]
+    },
+    "GoogleSheets": {
+      "command": "node",
+      "args": ["google-mcp/sheets/server.mjs"]
+    },
+    "figma": {
+      "url": "https://mcp.figma.com/mcp"
+    },
+    "Notion_FIGMA_SIE WORKSPACE": {
+      "url": "https://mcp.notion.com/mcp",
+      "headers": {}
+    },
+    "Excalidraw": {
+      "command": "npx",
+      "args": ["-y", "excalidraw-mcp"]
+    },
+    "mcp-mermaid": {
+      "command": "cmd",
+      "args": ["/c", "npx", "-y", "mcp-mermaid"]
+    },
+    "Ga4": {
+      "command": "uvx",
+      "args": ["--from", "google-analytics-mcp", "ga4-mcp-server"],
+      "env": {
+        "GOOGLE_APPLICATION_CREDENTIALS": "google-mcp/analytics/credentials.json",
+        "GA4_PROPERTY_ID": "YOUR_GA4_PROPERTY_ID"
+      }
+    },
+    "GoogleTagManager": {
+      "command": "node",
+      "args": ["google-mcp/tagManager/server.mjs"],
+      "env": {
+        "GOOGLE_APPLICATION_CREDENTIALS": "google-mcp/tagManager/credentials.json"
+      }
+    }
+  }
+}

@@ -1,6 +1,11 @@
-node_modules
+node_modules/
 .env
+.env.*
 credentials.json
+**/credentials.json
 .DS_Store
 .vscode/
 mcp.json
+.cursor/mcp.json
+excalidraw.log
+moviepick-tobe-raw-master/
